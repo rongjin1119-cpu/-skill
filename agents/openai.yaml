@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D 打印模型与装配"
+  short_description: "从六视造型到可打印模型，处理实体拆件、隐藏接缝、装配公差与 3MF 切片"
+  default_prompt: "用 $printable-model-workflow 检查现有模型，完成结构拆件和装配验证。"
